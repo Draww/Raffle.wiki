@@ -1,4 +1,10 @@
-<div align="center"><p><h1>Actions</h1></p>
+<div align="center"><h1>Actions</h1>
+
+<div align="left">
+<b>{} = Required value</b><br><br>
+Actions are functions that can be run after certain conditions are met, they can be commands, items, sounds, etc. There is an extensive list of actions that can be performed.
+</div><br>
+
 <table style="width:100%">
   <tr>
     <th>Name</th>
